@@ -1,0 +1,42 @@
+[
+    {
+        "impact_grade": "PGA(g) Umbral 1",
+        "damage_state": "Minor",
+        "mean_pga_g": 0.11605576120474229,
+        "std_dev_pga_g": 0.01935290354957923,
+        "beta_pga": 0.16561310385458097,
+        "mean_drift": 0.0033995795790012656,
+        "std_dev_drift": 0.0005223149498297882,
+        "beta_drift": 0.15274575851097488
+    },
+    {
+        "impact_grade": "PGA(g) Umbral 2",
+        "damage_state": "Moderate",
+        "mean_pga_g": 0.19794381497971808,
+        "std_dev_pga_g": 0.02140859438603957,
+        "beta_pga": 0.10784060773699473,
+        "mean_drift": 0.006540210803442107,
+        "std_dev_drift": 0.0011458231473096064,
+        "beta_drift": 0.17387420272259346
+    },
+    {
+        "impact_grade": "PGA(g) Umbral 3",
+        "damage_state": "Severe",
+        "mean_pga_g": 0.27588706152879594,
+        "std_dev_pga_g": 0.03306018487809021,
+        "beta_pga": 0.11940543621787879,
+        "mean_drift": 0.010640550959287287,
+        "std_dev_drift": 0.0021409482013258784,
+        "beta_drift": 0.19921357810844095
+    },
+    {
+        "impact_grade": "PGA(g) Umbral 4",
+        "damage_state": "Catastrophic",
+        "mean_pga_g": 0.35496624442669167,
+        "std_dev_pga_g": 0.06292254485853835,
+        "beta_pga": 0.1758941638842259,
+        "mean_drift": 0.014782041880616529,
+        "std_dev_drift": 0.00491942138242651,
+        "beta_drift": 0.32409722560577914
+    }
+]

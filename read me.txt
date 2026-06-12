@@ -1,0 +1,90 @@
+==========================================
+Analizador Comparativo de Espectros de Respuesta Sísmica - INFO
+==========================================
+Pagina de PEER Ground Motion Database.
+https://ngawest2.berkeley.edu/spectras/new?sourceDb_flag=1
+Es necesario registrarse para consultar y descargar las bases de datos simicos Internacionales.
+
+Strong Motion Virtual Data Center (VDC)
+https://www.strongmotioncenter.org/vdc/scripts/search.plx
+
+Plataforma desarrollada por SENCICO permite consultar el peligro sísmico probabilístico en distintas zonas del Perú. A través de coordenadas geográficas.
+http://ppsh.sencico.gob.pe/
+
+En la carpeta "Base de Datos PEER" ya un excel con los que puede trabajar y consultar en la pagina mencionada del PEER.
+Puede usar la herramienta de filtrado integrada en esta aplicación (Menú "🔎Filtrar") para explorar estos datos.
+
+Instrucciones de Uso:
+---------------------
+
+1.  **Cargar Datos**: Usa el menú "Cargar Datos" para seleccionar las carpetas que contienen:
+    -   `Aceleraciones Internacionales`: Espectros de respuesta en formato .csv o .txt. La aplicación puede leer ambos formatos.
+    -   `Espectros de Peligro Uniforme`: Archivos .csv con los datos nacionales de SENCICO.
+
+2.  **Seleccionar Opciones**: A través de los menús superiores, elige:
+    -   `⏳Periodos de Retorno`: Selecciona los periodos de retorno del EPU que deseas visualizar.
+    -   `📈Opciones de Escala`: Elige entre escala normal o logarítmica para la gráfica.
+    -   `📊Estadísticas`: Activa las estadísticas que quieres calcular sobre los datos internacionales (Media, Máximo, etc.).
+
+3.  **Analizar**: Presiona el botón "▶ Comparar y Analizar" para generar la gráfica comparativa.
+
+4.  **Exportar**: Una vez generada la gráfica, puedes usar el menú "💾Exportar a XLSX" para guardar todos los datos (internacionales, nacionales y estadísticos) en un único archivo de Excel con hojas separadas.
+
+5.  **Filtrar Datos (PEER)**: Usa el menú "🔎Filtrar" para abrir una herramienta dedicada a los datos de la base de datos del PEER. Permite:
+    - Cargar archivos de la base de datos del PEER (CSV o XLSX).
+    - Aplicar filtros numéricos a las columnas (ej. PGA(g) > 0.5).
+    - Exportar los "Record Sequence Number" (RSN) de los registros filtrados a un archivo .txt, listo para ser usado en una nueva consulta en la web de PEER.
+    - Guardar la vista de datos filtrada en un archivo .xlsx.
+
+6.  **Procesar Registros**: Usa el menú "⚙️ Procesar Registros AT2" para convertir registros sísmicos en formato .AT2 a espectros de respuesta en formato .csv, aplicando filtros y correcciones.
+
+7.  **Escalar Espectro Sa**: Usa el menú "📈 Escalar Espectro Sa" para abrir la herramienta de escalado de espectros según la norma E.030. Esta funcionalidad permite:
+    - Cargar una carpeta con espectros de respuesta (formato nacional o internacional).
+    - Ingresar los parámetros de la norma (Z, U, S, T, Tp, Tl, R). Estos parámetros se pueden guardar y cargar.
+    - Calcular y graficar el Espectro de Diseño, el SRSS de los registros, el Factor de Escala (FA) y el espectro final escalado.
+    - Exportar todos los resultados y datos de entrada a un archivo .xlsx.
+
+8.  **Análisis Dinámico Incremental (IDA)**: Usa el menú "Escalamiento para el Análisis Dinámico Incremental" para escalar registros sísmicos según la norma E.030 para análisis IDA. Permite:
+    - Cargar carpetas separadas de pseudo-aceleraciones (para cálculo) y aceleraciones originales (para escalado).
+    - Escalar todos los registros para que coincidan con el Espectro de Diseño en el periodo fundamental (T).
+    - Exportar tanto las pseudo-aceleraciones como las aceleraciones originales escaladas a formato .txt, listas para otros programas.
+
+9.  **Automatización con STERA3D**: Usa el menú "STERA3D" para preparar y ejecutar análisis automatizados.
+    - **Organizar Registros**: Toma carpetas de registros separadas por dirección (EW, NS) y las organiza en la estructura que necesita el script de automatización.
+    - **Iniciar Análisis**: Ejecuta múltiples análisis variando los factores de amplificación (POWER), generando carpetas de resultados para cada conjunto de factores.
+
+10. **Curvas IDA y de Fragilidad**:
+    - **Curvas IDA**: Permite cargar los resultados de los análisis de STERA3D para visualizar las curvas de Análisis Dinámico Incremental (PGA vs. Deriva). Calcula e informa los valores de PGA en los que se alcanzan diferentes estados de daño.
+    - **Curvas de Fragilidad**: A partir de los datos de las curvas IDA, calcula y grafica las curvas de fragilidad, mostrando la probabilidad de alcanzar o exceder ciertos estados de daño para un nivel de intensidad sísmica.
+
+
+Instalación de Librerías:
+-------------------------
+Puedes instalar las librerías necesarias utilizando pip.
+Abre una terminal o consola y ejecuta los siguientes comandos:
+pip install numpy
+pip install matplotlib
+pip install pandas
+pip install openpyxl
+pip install scipy
+
+Ejecución de la Aplicación:
+---------------------------
+Una vez instaladas las librerías, ejecuta la aplicación desde la carpeta principal del proyecto con el siguiente comando:
+
+python main.py
+
+Nota
+Asegúrate de que tengas Python 3.x instalado en tu sistema.
+
+Descripción de cada librería y su uso en los códigos mencionados:
+-----------------------------------------------------------------
+numpy: Cálculos numéricos y manipulación de arrays (processing, analysis).
+matplotlib: Creación de gráficos y visualizaciones (gui).
+pandas: Manipulación y análisis de datos (gui, analysis).
+openpyxl: Lectura y escritura de archivos Excel (analysis).
+tkinter: Creación de la interfaz gráfica de usuario (gui).
+scipy: Cálculos científicos, como el filtrado de señales (processing).
+
+AVISO IMPORTANTE
+Estos programas y aplicaciones han sido desarrollados con fines académicos y de investigación. Su uso está destinado exclusivamente para fines educativos y de aprendizaje.

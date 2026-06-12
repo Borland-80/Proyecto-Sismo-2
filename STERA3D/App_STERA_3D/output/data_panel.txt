@@ -1,0 +1,773 @@
+
+**** CONNECTION PANEL ****
+control parameters
+   nelcp =  192
+mt--------GV
+ 1 0.697E+08
+ 2 0.697E+08
+ 3 0.697E+08
+ 4 0.697E+08
+ 5 0.697E+08
+ 6 0.906E+08
+ 7 0.906E+08
+ 8 0.697E+08
+ 9 0.697E+08
+10 0.906E+08
+11 0.906E+08
+12 0.697E+08
+13 0.697E+08
+14 0.906E+08
+15 0.906E+08
+16 0.697E+08
+17 0.697E+08
+18 0.906E+08
+19 0.906E+08
+20 0.697E+08
+21 0.697E+08
+22 0.697E+08
+23 0.697E+08
+24 0.697E+08
+25 0.697E+08
+26 0.697E+08
+27 0.697E+08
+28 0.697E+08
+29 0.697E+08
+30 0.906E+08
+31 0.906E+08
+32 0.697E+08
+33 0.697E+08
+34 0.906E+08
+35 0.906E+08
+36 0.697E+08
+37 0.697E+08
+38 0.906E+08
+39 0.906E+08
+40 0.697E+08
+41 0.697E+08
+42 0.906E+08
+43 0.906E+08
+44 0.697E+08
+45 0.697E+08
+46 0.697E+08
+47 0.697E+08
+48 0.697E+08
+49 0.697E+08
+50 0.697E+08
+51 0.697E+08
+52 0.697E+08
+53 0.697E+08
+54 0.906E+08
+55 0.906E+08
+56 0.697E+08
+57 0.697E+08
+58 0.906E+08
+59 0.906E+08
+60 0.697E+08
+61 0.697E+08
+62 0.906E+08
+63 0.906E+08
+64 0.697E+08
+65 0.697E+08
+66 0.906E+08
+67 0.906E+08
+68 0.697E+08
+69 0.697E+08
+70 0.697E+08
+71 0.697E+08
+72 0.697E+08
+73 0.697E+08
+74 0.697E+08
+75 0.697E+08
+76 0.697E+08
+77 0.697E+08
+78 0.906E+08
+79 0.906E+08
+80 0.697E+08
+81 0.697E+08
+82 0.906E+08
+83 0.906E+08
+84 0.697E+08
+85 0.697E+08
+86 0.906E+08
+87 0.906E+08
+88 0.697E+08
+89 0.697E+08
+90 0.906E+08
+91 0.906E+08
+92 0.697E+08
+93 0.697E+08
+94 0.697E+08
+95 0.697E+08
+96 0.697E+08
+97 0.697E+08
+98 0.697E+08
+99 0.697E+08
+** 0.697E+08
+** 0.697E+08
+** 0.906E+08
+** 0.906E+08
+** 0.697E+08
+** 0.697E+08
+** 0.906E+08
+** 0.906E+08
+** 0.697E+08
+** 0.697E+08
+** 0.906E+08
+** 0.906E+08
+** 0.697E+08
+** 0.697E+08
+** 0.906E+08
+** 0.906E+08
+** 0.697E+08
+** 0.697E+08
+** 0.697E+08
+** 0.697E+08
+** 0.697E+08
+** 0.697E+08
+** 0.697E+08
+** 0.697E+08
+** 0.697E+08
+** 0.697E+08
+** 0.906E+08
+** 0.906E+08
+** 0.697E+08
+** 0.697E+08
+** 0.906E+08
+** 0.906E+08
+** 0.697E+08
+** 0.697E+08
+** 0.906E+08
+** 0.906E+08
+** 0.697E+08
+** 0.697E+08
+** 0.906E+08
+** 0.906E+08
+** 0.697E+08
+** 0.697E+08
+** 0.697E+08
+** 0.697E+08
+** 0.697E+08
+** 0.697E+08
+** 0.697E+08
+** 0.697E+08
+** 0.697E+08
+** 0.697E+08
+** 0.906E+08
+** 0.906E+08
+** 0.697E+08
+** 0.697E+08
+** 0.906E+08
+** 0.906E+08
+** 0.697E+08
+** 0.697E+08
+** 0.906E+08
+** 0.906E+08
+** 0.697E+08
+** 0.697E+08
+** 0.906E+08
+** 0.906E+08
+** 0.697E+08
+** 0.697E+08
+** 0.697E+08
+** 0.697E+08
+** 0.697E+08
+** 0.697E+08
+** 0.697E+08
+** 0.697E+08
+** 0.697E+08
+** 0.697E+08
+** 0.906E+08
+** 0.906E+08
+** 0.697E+08
+** 0.697E+08
+** 0.906E+08
+** 0.906E+08
+** 0.697E+08
+** 0.697E+08
+** 0.906E+08
+** 0.906E+08
+** 0.697E+08
+** 0.697E+08
+** 0.906E+08
+** 0.906E+08
+** 0.697E+08
+** 0.697E+08
+** 0.697E+08
+** 0.697E+08
+** 0.697E+08
+
+ Connection Panel No.  1  Number of variables = 0
+
+
+ Connection Panel No.  2  Number of variables = 0
+
+
+ Connection Panel No.  3  Number of variables = 0
+
+
+ Connection Panel No.  4  Number of variables = 0
+
+
+ Connection Panel No.  5  Number of variables = 0
+
+
+ Connection Panel No.  6  Number of variables = 0
+
+
+ Connection Panel No.  7  Number of variables = 0
+
+
+ Connection Panel No.  8  Number of variables = 0
+
+
+ Connection Panel No.  9  Number of variables = 0
+
+
+ Connection Panel No. 10  Number of variables = 0
+
+
+ Connection Panel No. 11  Number of variables = 0
+
+
+ Connection Panel No. 12  Number of variables = 0
+
+
+ Connection Panel No. 13  Number of variables = 0
+
+
+ Connection Panel No. 14  Number of variables = 0
+
+
+ Connection Panel No. 15  Number of variables = 0
+
+
+ Connection Panel No. 16  Number of variables = 0
+
+
+ Connection Panel No. 17  Number of variables = 0
+
+
+ Connection Panel No. 18  Number of variables = 0
+
+
+ Connection Panel No. 19  Number of variables = 0
+
+
+ Connection Panel No. 20  Number of variables = 0
+
+
+ Connection Panel No. 21  Number of variables = 0
+
+
+ Connection Panel No. 22  Number of variables = 0
+
+
+ Connection Panel No. 23  Number of variables = 0
+
+
+ Connection Panel No. 24  Number of variables = 0
+
+
+ Connection Panel No. 25  Number of variables = 0
+
+
+ Connection Panel No. 26  Number of variables = 0
+
+
+ Connection Panel No. 27  Number of variables = 0
+
+
+ Connection Panel No. 28  Number of variables = 0
+
+
+ Connection Panel No. 29  Number of variables = 0
+
+
+ Connection Panel No. 30  Number of variables = 0
+
+
+ Connection Panel No. 31  Number of variables = 0
+
+
+ Connection Panel No. 32  Number of variables = 0
+
+
+ Connection Panel No. 33  Number of variables = 0
+
+
+ Connection Panel No. 34  Number of variables = 0
+
+
+ Connection Panel No. 35  Number of variables = 0
+
+
+ Connection Panel No. 36  Number of variables = 0
+
+
+ Connection Panel No. 37  Number of variables = 0
+
+
+ Connection Panel No. 38  Number of variables = 0
+
+
+ Connection Panel No. 39  Number of variables = 0
+
+
+ Connection Panel No. 40  Number of variables = 0
+
+
+ Connection Panel No. 41  Number of variables = 0
+
+
+ Connection Panel No. 42  Number of variables = 0
+
+
+ Connection Panel No. 43  Number of variables = 0
+
+
+ Connection Panel No. 44  Number of variables = 0
+
+
+ Connection Panel No. 45  Number of variables = 0
+
+
+ Connection Panel No. 46  Number of variables = 0
+
+
+ Connection Panel No. 47  Number of variables = 0
+
+
+ Connection Panel No. 48  Number of variables = 0
+
+
+ Connection Panel No. 49  Number of variables = 0
+
+
+ Connection Panel No. 50  Number of variables = 0
+
+
+ Connection Panel No. 51  Number of variables = 0
+
+
+ Connection Panel No. 52  Number of variables = 0
+
+
+ Connection Panel No. 53  Number of variables = 0
+
+
+ Connection Panel No. 54  Number of variables = 0
+
+
+ Connection Panel No. 55  Number of variables = 0
+
+
+ Connection Panel No. 56  Number of variables = 0
+
+
+ Connection Panel No. 57  Number of variables = 0
+
+
+ Connection Panel No. 58  Number of variables = 0
+
+
+ Connection Panel No. 59  Number of variables = 0
+
+
+ Connection Panel No. 60  Number of variables = 0
+
+
+ Connection Panel No. 61  Number of variables = 0
+
+
+ Connection Panel No. 62  Number of variables = 0
+
+
+ Connection Panel No. 63  Number of variables = 0
+
+
+ Connection Panel No. 64  Number of variables = 0
+
+
+ Connection Panel No. 65  Number of variables = 0
+
+
+ Connection Panel No. 66  Number of variables = 0
+
+
+ Connection Panel No. 67  Number of variables = 0
+
+
+ Connection Panel No. 68  Number of variables = 0
+
+
+ Connection Panel No. 69  Number of variables = 0
+
+
+ Connection Panel No. 70  Number of variables = 0
+
+
+ Connection Panel No. 71  Number of variables = 0
+
+
+ Connection Panel No. 72  Number of variables = 0
+
+
+ Connection Panel No. 73  Number of variables = 0
+
+
+ Connection Panel No. 74  Number of variables = 0
+
+
+ Connection Panel No. 75  Number of variables = 0
+
+
+ Connection Panel No. 76  Number of variables = 0
+
+
+ Connection Panel No. 77  Number of variables = 0
+
+
+ Connection Panel No. 78  Number of variables = 0
+
+
+ Connection Panel No. 79  Number of variables = 0
+
+
+ Connection Panel No. 80  Number of variables = 0
+
+
+ Connection Panel No. 81  Number of variables = 0
+
+
+ Connection Panel No. 82  Number of variables = 0
+
+
+ Connection Panel No. 83  Number of variables = 0
+
+
+ Connection Panel No. 84  Number of variables = 0
+
+
+ Connection Panel No. 85  Number of variables = 0
+
+
+ Connection Panel No. 86  Number of variables = 0
+
+
+ Connection Panel No. 87  Number of variables = 0
+
+
+ Connection Panel No. 88  Number of variables = 0
+
+
+ Connection Panel No. 89  Number of variables = 0
+
+
+ Connection Panel No. 90  Number of variables = 0
+
+
+ Connection Panel No. 91  Number of variables = 0
+
+
+ Connection Panel No. 92  Number of variables = 0
+
+
+ Connection Panel No. 93  Number of variables = 0
+
+
+ Connection Panel No. 94  Number of variables = 0
+
+
+ Connection Panel No. 95  Number of variables = 0
+
+
+ Connection Panel No. 96  Number of variables = 0
+
+
+ Connection Panel No. 97  Number of variables = 0
+
+
+ Connection Panel No. 98  Number of variables = 0
+
+
+ Connection Panel No. 99  Number of variables = 0
+
+
+ Connection Panel No.100  Number of variables = 0
+
+
+ Connection Panel No.101  Number of variables = 0
+
+
+ Connection Panel No.102  Number of variables = 0
+
+
+ Connection Panel No.103  Number of variables = 0
+
+
+ Connection Panel No.104  Number of variables = 0
+
+
+ Connection Panel No.105  Number of variables = 0
+
+
+ Connection Panel No.106  Number of variables = 0
+
+
+ Connection Panel No.107  Number of variables = 0
+
+
+ Connection Panel No.108  Number of variables = 0
+
+
+ Connection Panel No.109  Number of variables = 0
+
+
+ Connection Panel No.110  Number of variables = 0
+
+
+ Connection Panel No.111  Number of variables = 0
+
+
+ Connection Panel No.112  Number of variables = 0
+
+
+ Connection Panel No.113  Number of variables = 0
+
+
+ Connection Panel No.114  Number of variables = 0
+
+
+ Connection Panel No.115  Number of variables = 0
+
+
+ Connection Panel No.116  Number of variables = 0
+
+
+ Connection Panel No.117  Number of variables = 0
+
+
+ Connection Panel No.118  Number of variables = 0
+
+
+ Connection Panel No.119  Number of variables = 0
+
+
+ Connection Panel No.120  Number of variables = 0
+
+
+ Connection Panel No.121  Number of variables = 0
+
+
+ Connection Panel No.122  Number of variables = 0
+
+
+ Connection Panel No.123  Number of variables = 0
+
+
+ Connection Panel No.124  Number of variables = 0
+
+
+ Connection Panel No.125  Number of variables = 0
+
+
+ Connection Panel No.126  Number of variables = 0
+
+
+ Connection Panel No.127  Number of variables = 0
+
+
+ Connection Panel No.128  Number of variables = 0
+
+
+ Connection Panel No.129  Number of variables = 0
+
+
+ Connection Panel No.130  Number of variables = 0
+
+
+ Connection Panel No.131  Number of variables = 0
+
+
+ Connection Panel No.132  Number of variables = 0
+
+
+ Connection Panel No.133  Number of variables = 0
+
+
+ Connection Panel No.134  Number of variables = 0
+
+
+ Connection Panel No.135  Number of variables = 0
+
+
+ Connection Panel No.136  Number of variables = 0
+
+
+ Connection Panel No.137  Number of variables = 0
+
+
+ Connection Panel No.138  Number of variables = 0
+
+
+ Connection Panel No.139  Number of variables = 0
+
+
+ Connection Panel No.140  Number of variables = 0
+
+
+ Connection Panel No.141  Number of variables = 0
+
+
+ Connection Panel No.142  Number of variables = 0
+
+
+ Connection Panel No.143  Number of variables = 0
+
+
+ Connection Panel No.144  Number of variables = 0
+
+
+ Connection Panel No.145  Number of variables = 0
+
+
+ Connection Panel No.146  Number of variables = 0
+
+
+ Connection Panel No.147  Number of variables = 0
+
+
+ Connection Panel No.148  Number of variables = 0
+
+
+ Connection Panel No.149  Number of variables = 0
+
+
+ Connection Panel No.150  Number of variables = 0
+
+
+ Connection Panel No.151  Number of variables = 0
+
+
+ Connection Panel No.152  Number of variables = 0
+
+
+ Connection Panel No.153  Number of variables = 0
+
+
+ Connection Panel No.154  Number of variables = 0
+
+
+ Connection Panel No.155  Number of variables = 0
+
+
+ Connection Panel No.156  Number of variables = 0
+
+
+ Connection Panel No.157  Number of variables = 0
+
+
+ Connection Panel No.158  Number of variables = 0
+
+
+ Connection Panel No.159  Number of variables = 0
+
+
+ Connection Panel No.160  Number of variables = 0
+
+
+ Connection Panel No.161  Number of variables = 0
+
+
+ Connection Panel No.162  Number of variables = 0
+
+
+ Connection Panel No.163  Number of variables = 0
+
+
+ Connection Panel No.164  Number of variables = 0
+
+
+ Connection Panel No.165  Number of variables = 0
+
+
+ Connection Panel No.166  Number of variables = 0
+
+
+ Connection Panel No.167  Number of variables = 0
+
+
+ Connection Panel No.168  Number of variables = 0
+
+
+ Connection Panel No.169  Number of variables = 0
+
+
+ Connection Panel No.170  Number of variables = 0
+
+
+ Connection Panel No.171  Number of variables = 0
+
+
+ Connection Panel No.172  Number of variables = 0
+
+
+ Connection Panel No.173  Number of variables = 0
+
+
+ Connection Panel No.174  Number of variables = 0
+
+
+ Connection Panel No.175  Number of variables = 0
+
+
+ Connection Panel No.176  Number of variables = 0
+
+
+ Connection Panel No.177  Number of variables = 0
+
+
+ Connection Panel No.178  Number of variables = 0
+
+
+ Connection Panel No.179  Number of variables = 0
+
+
+ Connection Panel No.180  Number of variables = 0
+
+
+ Connection Panel No.181  Number of variables = 0
+
+
+ Connection Panel No.182  Number of variables = 0
+
+
+ Connection Panel No.183  Number of variables = 0
+
+
+ Connection Panel No.184  Number of variables = 0
+
+
+ Connection Panel No.185  Number of variables = 0
+
+
+ Connection Panel No.186  Number of variables = 0
+
+
+ Connection Panel No.187  Number of variables = 0
+
+
+ Connection Panel No.188  Number of variables = 0
+
+
+ Connection Panel No.189  Number of variables = 0
+
+
+ Connection Panel No.190  Number of variables = 0
+
+
+ Connection Panel No.191  Number of variables = 0
+
+
+ Connection Panel No.192  Number of variables = 0
+
